@@ -41,4 +41,3 @@ Because the entire application is contained within one file, installation is vir
 1. Clone this repository:
    ```bash
    git clone https://github.com/dumiduneeshan/Invoice-Quotation-Studio.git
-   cd Invoice-Quotation-Studio
